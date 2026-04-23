@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Школьная столовая</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h1>Большесосновская школа | Меню столовой всеобщего питания и свободной продажи</h1>
+
+<div class="main">
+
+  <!-- ЛЕВАЯ ЧАСТЬ -->
+  <div class="left">
+
+    <div class="days">
+      <button onclick="showDay('mon', this)">Пн</button>
+      <button onclick="showDay('tue', this)">Вт</button>
+      <button onclick="showDay('wed', this)">Ср</button>
+      <button onclick="showDay('thu', this)">Чт</button>
+      <button onclick="showDay('fri', this)">Пт</button>
+    </div>
+
+    <!-- ПОНЕДЕЛЬНИК -->
+    <div class="day active" id="mon">
+      <h2>Понедельник</h2>
+      <h3>🍳 Завтрак (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/kasha_mannaya.png"></div><p class="name">Каша манная</p></div>
+        <div class="item"><div class="img-box"><img src="images/kakao.png"></div><p class="name">Какао</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/maslo.png"></div><p class="name">Масло</p></div>
+      </div>
+
+      <h3>🍕 Обед (5-6 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп свекольник</p></div>
+        <div class="item"><div class="img-box"><img src="images/macaroni_tefteli.png"></div><p class="name">Рожки с тефтелей</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Томатный салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/apple.png"></div><p class="name">Яблоко</p></div>
+      </div>
+
+      <h3>🥣 Обед (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп свекольник</p></div>
+        <div class="item"><div class="img-box"><img src="images/grecha_teftelei.png"></div><p class="name">Греча с тефтелей</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/apple.png"></div><p class="name">Яблоко</p></div>
+      </div>
+    </div>
+
+    <!-- ВТОРНИК -->
+    <div class="day" id="tue">
+      <h2>Вторник</h2>
+      <h3>🍳 Завтрак</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/kasha_psheno.png"></div><p class="name">Каша пшённая</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/maslo.png"></div><p class="name">Масло</p></div>
+      </div>
+
+      <h3>🍕 Обед (5-6 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/soup_gorohovii.png"></div><p class="name">Суп гороховый</p></div>
+        <div class="item"><div class="img-box"><img src="images/macaroni_tefteli.png"></div><p class="name">Рожки с тефтелей</p></div>
+        <div class="item"><div class="img-box"><img src="images/salat_ogurec.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+      </div>
+
+      <h3>🥣 Обед (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/soup_gorohovii.png"></div><p class="name">Суп гороховый</p></div>
+        <div class="item"><div class="img-box"><img src="images/puree_cutlet.png"></div><p class="name">Пюре с котлетой</p></div>
+        <div class="item"><div class="img-box"><img src="images/salat_ogurec.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+      </div>
+    </div>
+
+    <!-- СРЕДА -->
+    <div class="day" id="wed">
+      <h2>Среда</h2>
+
+      <h3>🍳 Завтрак</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/kasha_mannaya.png"></div><p class="name">Каша манная</p></div>
+        <div class="item"><div class="img-box"><img src="images/kakao.png"></div><p class="name">Какао</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/maslo.png"></div><p class="name">Масло</p></div>
+      </div>
+
+      <h3>🍕 Обед (5-6 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/soup_kurinii.png"></div><p class="name">Суп куриный</p></div>
+        <div class="item"><div class="img-box"><img src="images/grecha_teftelei.png"></div><p class="name">Греча с тефтелей</p></div>
+        <div class="item"><div class="img-box"><img src="images/salat_ovoshnoy.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/banana.png"></div><p class="name">Банан</p></div>
+      </div>
+
+      <h3>🥣 Обед (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/soup_kurinii.png"></div><p class="name">Суп куриный</p></div>
+        <div class="item"><div class="img-box"><img src="images/macaroni_tefteli.png"></div><p class="name">Рожки с тефтелей</p></div>
+        <div class="item"><div class="img-box"><img src="images/salat_ovoshnoy.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/banana.png"></div><p class="name">Банан</p></div>
+      </div>
+    </div>
+
+    <!-- ЧЕТВЕРГ -->
+    <div class="day" id="thu">
+      <h2>Четверг</h2>
+
+      <h3>🍳 Завтрак</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/kasha_grechka.png"></div><p class="name">Гречка</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/maslo.png"></div><p class="name">Масло</p></div>
+      </div>
+
+      <h3>🍕 Обед (5-6 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп</p></div>
+        <div class="item"><div class="img-box"><img src="images/macaroni_cutlet.png"></div><p class="name">Рожки с котлетой</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+      </div>
+
+      <h3>🥣 Обед (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп</p></div>
+        <div class="item"><div class="img-box"><img src="images/puree_cutlet.png"></div><p class="name">Пюре</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+      </div>
+    </div>
+
+    <!-- ПЯТНИЦА -->
+    <div class="day" id="fri">
+      <h2>Пятница</h2>
+
+      <h3>🍳 Завтрак</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/kasha_mannaya.png"></div><p class="name">Каша</p></div>
+        <div class="item"><div class="img-box"><img src="images/kakao.png"></div><p class="name">Какао</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/maslo.png"></div><p class="name">Масло</p></div>
+      </div>
+
+      <h3>🍕 Обед (5-6 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп</p></div>
+        <div class="item"><div class="img-box"><img src="images/macaroni_tefteli.png"></div><p class="name">Рожки</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/mandarini.png"></div><p class="name">Мандарины</p></div>
+      </div>
+
+      <h3>🥣 Обед (7-11 класс)</h3>
+      <div class="items-row">
+        <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп</p></div>
+        <div class="item"><div class="img-box"><img src="images/grecha_teftelei.png"></div><p class="name">Греча</p></div>
+        <div class="item"><div class="img-box"><img src="images/tomatnii_salat.png"></div><p class="name">Салат</p></div>
+        <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p></div>
+        <div class="item"><div class="img-box"><img src="images/bread.png"></div><p class="name">Хлеб</p></div>
+        <div class="item"><div class="img-box"><img src="images/mandarini.png"></div><p class="name">Мандарины</p></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ПРАВАЯ ЧАСТЬ -->
+  <div class="right">
+    <h2>🛒 Свободная продажа</h2>
+    <div class="items-row">
+      <div class="item"><div class="img-box"><img src="images/glazed_bun.png"></div><p class="name">Булочка</p><p class="price">20₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/tea.png"></div><p class="name">Чай</p><p class="price">2₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/compote.png"></div><p class="name">Компот</p><p class="price">11₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/plov.png"></div><p class="name">Плов</p><p class="price">72₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/puree_cutlet.png"></div><p class="name">Пюре с котлетой</p><p class="price">67₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/macaroni_cutlet.png"></div><p class="name">Чай</p><p class="price">69₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/borsch.png"></div><p class="name">Суп свекольник</p><p class="price">19₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/salat_ovoshnoy.png"></div><p class="name">Овощной салат</p><p class="price">19₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/soup_kurinii.png"></div><p class="name">Суп куринный</p><p class="price">33₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/kasha_grechka.png"></div><p class="name">Каша гречневая</p><p class="price">25₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/kasha_psheno.png"></div><p class="name">Каша пшённая</p><p class="price">23₽</p></div>
+      <div class="item"><div class="img-box"><img src="images/kasha_mannaya.png"></div><p class="name">Каша манная</p><p class="price">19₽</p></div>
+    </div>
+    </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

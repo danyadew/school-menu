@@ -1,0 +1,220 @@
+:root {
+  --main: #ff8000;
+  --bg: #0f1117;
+  --card: rgba(255,255,255,0.05);
+  --blur: blur(12px);
+}
+
+/* ОСНОВА */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #1a1f2b, #0f1117);
+  color: white;
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  padding: 25px;
+  margin: 0;
+  font-size: 28px;
+
+  background: linear-gradient(90deg, #ff8000, #ff8000);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ЛЕЙАУТ */
+.main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* БЛОКИ */
+.left, .right {
+  background: var(--card);
+  backdrop-filter: var(--blur);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.left { width: 70%; }
+.right { 
+  width: 30%;
+  overflow: hidden; /* фикс выхода за границы */
+}
+
+/* КНОПКИ ДНЕЙ */
+.days button {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.days button:hover {
+  background: var(--main);
+  transform: scale(1.1);
+}
+
+.days button.active {
+  background: var(--main);
+}
+
+/* ЗАГОЛОВКИ */
+h2 {
+  color: var(--main);
+}
+
+h3 {
+  margin-top: 25px;
+  color: #aaa;
+}
+
+/* ЛЕВАЯ ЧАСТЬ (расписание) */
+.left .items-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.left .item {
+  width: 150px;
+}
+
+/* ПРАВАЯ ЧАСТЬ (2 колонки) */
+.right .items-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  width: 100%;
+}
+
+.right .item {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* КАРТОЧКИ ОБЩИЕ */
+.item {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.item:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: rgba(255,255,255,0.1);
+}
+
+/* КАРТИНКИ */
+.img-box {
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ТЕКСТ */
+.name {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.price {
+  color: var(--main);
+  margin-top: 5px;
+}
+
+/* ПЕРЕКЛЮЧЕНИЕ ДНЕЙ */
+.day {
+  display: none;
+}
+
+.day.active {
+  display: block;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 АДАПТАЦИЯ ПОД ТЕЛЕФОН */
+@media (max-width: 768px) {
+
+  .main {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .days {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+  }
+
+  .days button {
+    flex: 1;
+    min-width: 60px;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .items-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .item {
+    width: 45%;
+  }
+
+  .img-box img {
+    width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  h3 {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+}
